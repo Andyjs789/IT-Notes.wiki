@@ -27,7 +27,7 @@
   - They let us store the data that our CPU works with. 
     - EX: 1+2=3   *1=register* A     *2=register* B       *3=register* C  
 
-**Memory Controller Chip (MCC)*  
+**Memory Controller Chip (MCC)**  
   - A bridge between the CPU and the RAM. Helps to receive the data. 
     - CPU --> MCC --> RAM --> EDB  
 

@@ -84,4 +84,72 @@
           - Fix any problems flagged by the testing tools, especially temperature alerts. If the system becomes too unstable, roll back to the last frequency that produced a stable performance and stop overclocking the CPU.  
           - If the voltage appears to become insufficient to support the new frequency, increase the voltage by 0.05V. Do not increase the voltage above 1.4V without specialized cooling hardware.  
           - If the computer freezes or crashes, it has either become completely unstable or the CPU is not getting enough voltage to support the overclocked frequency. Use the BIOS to return to the last stable frequency or increase the voltage in 0.01V increments until stable.  
-        - If stable, reboot the computer before attempting the next increase. 
+        - If stable, reboot the computer before attempting the next increase.  
+
+# CPU  
+**CPU Sockets**  
+  - Land Grid Array (LGA) and Pin Grid Array (PGA)  
+    - LGA  
+      - Pins that stick out of the motherboard  
+    - PGA  
+      - The pins are located on the processor itself  
+    - Make sure your CPU and Motherboard is compatible  
+
+**32 and 64 bit**  
+  - Specifying how much data it can efficiently handle. 
+    - Having a 64 bit operating system are most apparent when you have a large amount of RAM (4G or more). 
+      - 64 can handle large amounts of memory more efficiently, being able to run several programs at the same time and switching between them frequently. 
+  - To upgrade from 32 bit to 64 bit, you must reformat your hard drive.  
+
+# RAM  
+  - We use RAM to store data that we want to access quickly. All RAM are volatile, so when we power off our machines, the data stored in RAM is cleared. 
+    - Different Ex of RAM usage:  
+      - Typing Documents
+      - Video games
+        - Not saving, and when the power shuts off, all the data is lost that wasn't saved. RAM is gone once the power is gone. 
+  
+**Types of RAM**  
+  - Dynamic random-access memory (DRAM)
+    - Where a one or zero is sent to DRAM, it stores each bit in a microscopic capacitor. 
+      - These semiconductors are put into chips that are on the RAM and store our data. 
+    - Different types of memory sticks that DRAM chips can be put on
+      - Dual Inline Memory Module (DIMM)
+  - After DRAM was created, RAM manufacturers built Synchronous DRAM (SDRAM)
+    - Type of RAM that is synchronized to our systems' clock speed allowing quicker processing of data. 
+    - Today's system, we use Double Data rate SDRAM (DDR SDRAM). Normally referred to as DDR
+      - DDR1, DDR2, DDR3, and DDR4 (fastest)
+        - DDR is faster, takes up less power and has a larger capacity than SDRAM versions. 
+
+# Mother Board   
+  - Allows us to expand our computer's functionality by adding expansion cards, routes power from the power supply and it allows all parts of the computer to communicate with each other. 
+  **Chipset**  
+    - Decides how components communicate to each other. 
+    - Allows us to manage data between our CPU, RAM, and peripherals. 
+    - Made up of two chips
+      - Northbridge 
+        - Interconnects stuff like RAM and video cards.
+      - Southbridge
+        - Maintains our Input/Output controllers
+          - EX: Hard drives and USB devices.  
+
+ **Expansion slots**  
+  - Gives us the ability to increase the functionality of the computer.  
+    -  Ex: If you wanted to upgrade your graphics card, you could purchase one and just install it on your motherboard through the expansion slot.  
+  - Peripheral Component Interconnect Express (PCIe)   
+    - PCIe bus looks like a slot on the motherboard (Connector port)  
+    - PCIe base expansion card looks like a smaller circuit board.  
+
+  **Form Factor**  
+The size of form factors determine the amount of stuff we can put in it and the amount of space we'll have.
+It plays a factor in what expansion slots you might want to use. Make sure that the motherboard can fit any replacement or upgrade that you want to implement. 
+Smaller that can't handle much workload
+Larger for a powerhouse workstation that you can add lots of functionality to  
+  - Common Form Factor  
+    - Advanced Technology eXtended (ATX)  
+      - Comes in different sizes  
+        - Desktops: full sized ATX's  
+    - Information Technology eXtended (ITX)  
+      - Smaller than ATX boards  
+        - EX: the Intel NUC uses a variation of the ITX boards that comes in three board sizes
+          - mini-ITX, nano-ITX, and pico-ITX
+    

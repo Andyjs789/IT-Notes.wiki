@@ -256,4 +256,7 @@ Usually very integrated and cannot be removed. The CPU, RAM, and storage might b
     - Provides power to drives or devices inside the computer. 
     - Hard drives, disc drives, or video cards. 
   - Punch Down Blocks
-    - A terminal strip used to connect telephone or data lines. Quick and easy way to connect wiring. 
+    - A terminal strip used to connect telephone or data lines. Quick and easy way to connect wiring.  
+
+# BIOS (Basic input output services)  
+  - 

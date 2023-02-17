@@ -146,10 +146,112 @@ Smaller that can't handle much workload
 Larger for a powerhouse workstation that you can add lots of functionality to  
   - Common Form Factor  
     - Advanced Technology eXtended (ATX)  
+      - ATX motherboard power adaptor has either 20 or 24 pins.
+        - 24 is standard as it provides more power to support additional expansion cards, CPU's, and more. 
       - Comes in different sizes  
         - Desktops: full sized ATX's  
     - Information Technology eXtended (ITX)  
       - Smaller than ATX boards  
         - EX: the Intel NUC uses a variation of the ITX boards that comes in three board sizes
-          - mini-ITX, nano-ITX, and pico-ITX
-    
+          - mini-ITX, nano-ITX, and pico-ITX  
+
+# Hard Drives  
+  - Smallest data storage is a bit  
+    - It can store one binary digit, so a one OR a zero.  
+  - Next largest unit is a byte  
+    - Comprised up to 8 bits.  
+    - Can hold a letter, number or symbol.  
+  - Next largest is a kibibyte (kilobyte (KB))  
+    - Made up of 1,024 bytes.  
+  - **2 Types of Hard Drives (HDD)**  
+    - Uses a spinning platter and a mechanical arm to read and write information   
+      - That speed allows you to read and write data faster known as RPM.  
+        - Quite fragile due to multiple moving parts.  
+    - Solid state drive (SSD)  
+      - No moving parts.  
+  - Interfaces that hard drives use to connect to our system.  
+    - ATA uses one cable for data transfer  
+    - SATA move data faster and use a more efficient cable.  
+    - NVM Express (NVMe)  
+      - The drive is added as an expansion slot; allows for greater throughput of data and increased efficiency.  
+  - Data Storage Measurements   
+    - Decimal  
+      - Kilo(3), Mega(6), Giga(9), Tera(12)  
+    - Binary  
+      - KiB (2^10), MiB (2^20), GiB (2^30), TiB (2^40)  
+    - Binary nomenclature are more accurate and more often used in computer engineering for numerical accuracy. 
+    - Decimal nomenclature are more commonly used to market computers and computer parts to the general public.  
+
+# Power Supply  
+Our computers use DC voltage, so we have to have a way to convert the AC voltage from our power outlet to something we can use. That's what the **Power Supply** does. It converts AC we get from the wall into low voltage DC power that we can use and transmit throughout our computer.  
+  - Direct Current (DC)  
+    - Moves in one direction  
+  - Alternating Current (AC)  
+    - Changes direction constantly  
+  - Amps (Pulls electricity)
+    - The measurement of the amount of electricity coming out of the source.  
+    - Pulls as much electricity needed  
+  - Voltage (Pushes electricity)  
+    - 3.3V 
+      - DIMMs, chipsets, and some PCI/AGP cards
+    - 5V
+      - SIMMS, disk drive logic, ISA
+    - 12V
+      - Motors and voltage regulators with high outputs 
+  - Wattage
+    - The amount of volts and amps that a device needs.  
+  - Volts of alternating current (VAC)  
+    - Americas is normally 110 VAC   
+    - Most of the world is 220 VAC  
+
+# Mobile Devices  
+Usually very integrated and cannot be removed. The CPU, RAM, and storage might be soldered directly to the devices motherboard. 
+  - System on a chip (SoC)  
+    - Has the CPU, RAM, and sometimes even the storage on a single chip.  
+    - Uses less power than if those components were separated.  
+
+# Batteries and Charging Systems  
+  - Charge Cycle  
+    - Measurement of the limited lifespan in rechargeable batteries.   
+    - One full charge and discharge of the battery  
+  - Inductive Charging (Wireless or cordless)
+    - Uses electromagnetic induction to provide electricity to portable devices. 
+    - Transfers energy through inductive coupling. 
+      - Inductive Coupled/Magnetically coupled
+        - A changing current through the first wire creates a changing magnetic field around it. The changing magnetic field induces an electromotive force (EMF) in the second wire.  
+
+# Peripherals and Ports  
+  - Peripherals are anything that you can connect to your computer externally that adds functionality.  
+  - USB  
+    - Universal serial bus (USB 2.0 are black and USB 3.0 are blue and 3.1 ports are teal)  
+    - USB 2.0 transfers speeds of 480 Mb/s  '
+      - Actual speed: 35/40 MB/s  
+    - USB 3.0 transfers speeds of 5 Gb/s  
+      - Actual speed: 300 MB/s  
+    - USB 3.1 transfers speeds of 10 Gb/s  
+      - Actual speed: 1.2 GB/s  
+    - USB4  
+      - Uses a thunderbolt 3 protocol and USB-C cables to transfer data at speeds of 40 Gbps and provide power. 
+> NOTE: Mb/s (Megabits per second) transfer speed and MB (Megabyte) is data storage.   
+  - DVI  
+    - Generally just output video  
+  - HDMI  
+    - Outputs both video and audio  
+  - Plain Old Telephone Service (POTS)  
+    - Twisted copper pair wires for landline telephones and dial-up internet.  
+    - The Register Jack 11 (RJ-11) connector is used for POTS.  
+  - Digital Subscriber Line (DSL)  
+    - Direct access to high speed networks through a modem. 
+    - The RJ-45 connects to a computer to network elements and is mostly used with ethernet cables.  
+  - Cable Internet  
+    - Uses a cable TV infrastructure and a modem to provide high-speed internet. 
+    - An F type connector is commonly used with cable modems  
+  - Fiber-optic Cables (Light)   
+    - Contains strands of glass fibers inside an insulated casing that send data long-distance and allow for higher-bandwidth communication.  
+  - DB89  
+    - Used for older peripherals like keyboards, mice, and joysticks.  
+  - Molex  
+    - Provides power to drives or devices inside the computer. 
+    - Hard drives, disc drives, or video cards. 
+  - Punch Down Blocks
+    - A terminal strip used to connect telephone or data lines. Quick and easy way to connect wiring. 

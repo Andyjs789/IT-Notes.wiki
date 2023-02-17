@@ -169,6 +169,8 @@ Larger for a powerhouse workstation that you can add lots of functionality to
         - Quite fragile due to multiple moving parts.  
     - Solid state drive (SSD)  
       - No moving parts.  
+      - Smaller for factor.
+      - Utilize non-volatile memory.
   - Interfaces that hard drives use to connect to our system.  
     - ATA uses one cable for data transfer  
     - SATA move data faster and use a more efficient cable.  

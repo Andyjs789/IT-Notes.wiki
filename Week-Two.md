@@ -186,37 +186,37 @@ Larger for a powerhouse workstation that you can add lots of functionality to
 
 # Power Supply  
 Our computers use DC voltage, so we have to have a way to convert the AC voltage from our power outlet to something we can use. That's what the **Power Supply** does. It converts AC we get from the wall into low voltage DC power that we can use and transmit throughout our computer.  
-  - Direct Current (DC)  
+  - **Direct Current** (DC)  
     - Moves in one direction  
-  - Alternating Current (AC)  
+  - **Alternating Current** (AC)  
     - Changes direction constantly  
-  - Amps (Pulls electricity)
+  - **Amps** (Pulls electricity)
     - The measurement of the amount of electricity coming out of the source.  
     - Pulls as much electricity needed  
-  - Voltage (Pushes electricity)  
+  - **Voltage** (Pushes electricity)  
     - 3.3V 
       - DIMMs, chipsets, and some PCI/AGP cards
     - 5V
       - SIMMS, disk drive logic, ISA
     - 12V
       - Motors and voltage regulators with high outputs 
-  - Wattage
+  - **Wattage**
     - The amount of volts and amps that a device needs.  
-  - Volts of alternating current (VAC)  
+  - **Volts of alternating current** (VAC)  
     - Americas is normally 110 VAC   
     - Most of the world is 220 VAC  
 
 # Mobile Devices  
 Usually very integrated and cannot be removed. The CPU, RAM, and storage might be soldered directly to the devices motherboard. 
-  - System on a chip (SoC)  
+  - **System on a chip** (SoC)  
     - Has the CPU, RAM, and sometimes even the storage on a single chip.  
     - Uses less power than if those components were separated.  
 
 # Batteries and Charging Systems  
-  - Charge Cycle  
+  - **Charge Cycle**  
     - Measurement of the limited lifespan in rechargeable batteries.   
     - One full charge and discharge of the battery  
-  - Inductive Charging (Wireless or cordless)
+  - **Inductive Charging** (Wireless or cordless)
     - Uses electromagnetic induction to provide electricity to portable devices. 
     - Transfers energy through inductive coupling. 
       - Inductive Coupled/Magnetically coupled
@@ -259,4 +259,102 @@ Usually very integrated and cannot be removed. The CPU, RAM, and storage might b
     - A terminal strip used to connect telephone or data lines. Quick and easy way to connect wiring.  
 
 # BIOS (Basic input output services)  
-  - 
+The BIOS is software that helps initialize the hardware in our computer and gets our operating system up and running. It is stored on the Motherboard in a memory called, The Read-only Memory Chip (ROM chip).
+  - **Drivers**  
+    - Contains instructions our CPU needs to understand external devices like keyboards, webcams, and printers.  
+  - **ROM**  
+    -  It is non-volatile, so it won't erase data upon shutting down the computer.  
+  - **UEFI** (Unified Extensible Firmware Interface)  
+    - Performs the same functions of starting your computer as a traditional BIOS.  
+      - Has more modern and better compatibility and support for newer hardware.  
+        - Most hardware out there has UEFI built in.  
+  - **Power on Self test** (POST)  
+    - Computers runs a test (beeps) in the beginning to make sure all the hardware works correctly before the BIOS.  
+      - If there is an error, the computer will produce different beeps to notify you as the video driver or other drivers have yet to load in the POST.  
+  - CMOS battery  
+    - Stores basic data about booting your computer like the date, time and how you wanted to start up.  
+
+# Putting it all together  
+Always make sure that your hardware fits your case but more importantly the **motherboard** you are using. 
+  - Installing the processor  
+    - Electrostatic discharge  
+      - Sending unwanted static into your hardware which could spark/pop your hardware.  
+  - **Steps in Order**   
+    - Motherboard that fits into your case.  
+      - Standoffs  
+        - Used to raise and attach your motherboard to the case.  
+    - CPU  
+      - Make sure the *marker* aligns with the motherboard sockets marker.  
+      - Use a little bit of force to secure it in (latch).  
+      - Add the thermal paste for your heatsink to your CPU which is connected to a fan that cools it down.  
+    - RAM  
+      - Locate DIMM slots on your motherboard.  
+      - Make sure to hear the click to make sure it's secure in it's slot.  
+    - Hard drive  
+      - Use one SATA to connect the SSD SATA hard drive onto the motherboard.  
+    - Case Fan  
+      - There is a small 'X'  
+        - Find the label on your motherboard that says rear fans  
+          > NOTE: Not all motherboards will have this  
+    - Power Supply  
+      - Secure your power supply with screws and keeping the cords out of the side/bottom assures no damage to the motherboard or other hardware.  
+      - Largest cord powers the motherboard   
+      - Mainly connect to the sockets that have the same amount of pins or that match the cords.  
+    - Graphics Card  
+      -  Into the PCI-Express slot on the motherboard  
+        - Place pressure until you hear the click  
+    - Peripherals  
+        - Monitor, Mouse, Speakers, Printers, etc...  
+
+# Mobile Display Types  
+  - **Liquid Crystal Display** (LCD)  
+    - Crystals that can be manipulated with electricity  
+    - Requires backlighting, often provided by LEDs  
+    - Displays that need backlighting are also called non-emissive or passive displays  
+    - Polarizers on either side of the liquid crystal layer control the path of the backlight to ensure the light is aimed towards the user. 
+    - **Common LCD Displays**  
+      - In-Plane Switching (IPS)  
+        - Liquid crystals are aligned horizontally to the screen.  
+        - Positives: Vibrant colors, high quality graphics, wide viewing areas.  
+        - Negatives: Expensive, lower refresh rates and slow response times. 
+          - IPS Glow: Where the backlight is visible from the side viewing angles.  
+      - **Twisted Nematic** (TN)  
+How it works: In TN displays, the liquid crystals are twisted. When voltage is applied, the crystals will untwist to change the angle of the light they transmit.  
+        - Uses:  TN displays are appropriate for basic business use (e.g., email, document, and spreadsheet applications). They are also used for games that need rapid display response times.  
+        - Positives: TN displays are low cost, easy to produce, have excellent refresh rates, response times, and resolutions. They are versatile and can be manufactured for any size and/or shape.  
+        - Negatives: TN displays have narrow viewing angles, low image quality, color distortion, and poor color accuracy and contrast.  
+      - **VA-Vertical Alignment**   
+How it works: In VA displays, the liquid crystal molecules are vertically aligned. They tilt when electricity passes through them.  
+        - Uses: VA displays are intended for general purpose. Provides mid-range performance for graphic work, movies, and TV.  
+        - Positives: VA displays offer great contrast, deep black shades, and fast response times. They are mid-range quality for refresh rates, image quality, viewing angle, and color reproduction.   
+        - Negatives: On VA displays, motion blur and ghosting occurs with fast-motion visuals.  
+      - **Organic Light Emitting Diodes** (OLED)
+OLEDs are diodes that emit light using organic (carbon-based) materials when electricity is passed through the diodes. Displays that are able to convert electricity into light are called emissive or active displays.  
+        - How it works: The basic structure of an OLED display consists of an emissive layer placed between a cathode (which injects electrons) and an anode (which removes electrons). Electricity enters through the cathode layer, passes into the emissive layer and conductive layer to create light, then out through the anode layer.  
+        - Uses:  OLED display technology can be used in foldable smartphones, rollable TVs, as backlighting in LCD TVs, for gaming, and inside VR headsets.  
+        - Positives: OLED displays deliver excellent picture quality, wide viewing angles, infinite contrast, fast response rate, and brilliant colors with true blacks. They are energy efficient, simpler to make, and much thinner than LCDs. OLED panels can be built to be flexible and even rollable.  
+        - Negatives: OLED displays are sensitive to light and moisture. Blue LEDs degrade faster than other LED colors causing color distortion over time. They are also prone to image retention and burn-in.  
+      - **Active Matrix Organic Light Emitting Diode** (AMOLED)
+Active Matrix Organic Light Emitting Diode (AMOLED) and Super AMOLED are recent technologies used in smartphone displays.   
+        - How it works: AMOLED displays are a type of OLED panel that uses active matrix technology. Active-matrix displays have active capacitors arranged in a matrix with thin film transistors (TFTs). This technology enables the control of each individual pixel for rapid state changes, including changing brightness and color. AMOLEDs have touchscreen functions integrated into the screen.  
+        - Uses: AMOLED and Super AMOLED panels are used in high-end mobile devices, flat screen monitors, curved screens, and touchscreens.  
+        - Positives: AMOLED displays offer a high picture quality and fast response time. Color and brightness are consistent across the screen. Fast-moving images and motion are displayed clearly without blurring or ghosting. Super AMOLED panels can display a wider range of colors with enhanced contrast, which makes them easy to view in a wider variety of lighting conditions.  
+        - Negatives: AMOLED displays have the same problems as OLED displays (listed above) plus AMOLED panels can be difficult and expensive to manufacture.  
+      - **Inorganic mini-LEDs** (mLEDs)  
+Inorganic mini-LEDs (mLEDs) are a next-generation, emissive display technology. 
+        - How it works: Mini-LED displays work the same way that OLED displays work, but the individual LED size is much smaller at approximately 50-60 micrometers.  
+        - Uses: Mini-LED displays are used for LCD backlighting in smartphones, public information displays, signage, electronics, vehicle displays, and more. Mini-LEDs are also the tech behind “Liquid Retina XDR” screens.  
+        - Positives: Mini-LED displays offer ultra high luminance, superior HDR fineness, long lifetimes, thin panels, and are readable in sunlight. They are also less expensive than micro-LED displays.  
+        - Negatives: Mini-LED displays, when used as LCD backlighting, are limited by the properties of LCD technology. Mini-LED displays for mobile devices are more expensive than OLED displays.   
+      - **Inorganic micro-LEDs** (μLEDs)
+Micro-LEDs (μLEDs) are also emissive, next-generation displays. 
+        - How it works: Micro-LED displays work the same way that OLED displays work, but the individual LED size is extremely small at 15 micrometers.  
+        - Uses: Micro-LED displays can be used in smartphones, AR/VR headsets, wearables, public information displays, wall-sized TVs, vehicle displays, and more.  
+        - Positives: Micro-LED displays offer superior performances across virtually all common display features, such as brightness, reaction speeds, power consumption, durability, color gamut, stability, viewing angles, HDR, contrast, refresh rates, transparency, seamless connectivity, and more. Micro-LED displays are readable in sunlight and have sensor integration capability.  
+        - Negatives: Micro-LED displays are expensive to manufacture and are not yet ready for mass production. 
+> Key Takeaways  
+  - Common LCDs include:  
+    - IPS, TN, and VA-Vertical Alignment displays  
+  - Common OLED    
+    - AMOLED, mLEDs, and uLEDs  
+

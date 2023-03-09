@@ -51,3 +51,7 @@ Tells us everything we need to know about the file
       - Linux  
         - EXT 4  
           - Compatible with older EXT file systems.  
+
+## Process Management  
+A process is a program that's executing.  
+A program is an application that we can run.  

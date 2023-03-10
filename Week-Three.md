@@ -12,9 +12,9 @@ The main core, communicates directly with hardware and manages system resources
       - System programs  
       - User Interfaces  
 - Most common OS  
-  - Windows  
-  - Mac  
-  - Linux  
+  - Windows (BIOS F2/F12/Del Keys)  
+  - Mac (BIOS F2/F12/Del Keys)  
+  - Linux (Press and hold the Option key)  
     - Open source operating system that is free to share, modify, and distribute.  
     - Linux itself is a kernel developed by Linus Torvalds. 
     - Linux OSs distributions:  
@@ -105,3 +105,30 @@ To start from nothing and follow a series of steps to arrive at a fully operatio
       - Controls access to our computer's resources. It loads up drivers and more so that our hardware can talk to our software. 
     - Essential system process and user space are launched  
       - Logins, Desktop environment, and basically allows us to interact with our system.  
+
+### External bootable devices  
+- USB Drive: You can use a USB drive loaded with resources needed to boot the computer.  
+- Optical Media: You can use a disk loaded with booting resources.  
+- Solid State Boot Drive: You use a solid state drive. Solid state drives do not use spinning discs or moving parts. This solid state drive can be installed in your computer or can be a smaller device such as a flash drive.  
+- External hot-swappable drive: You boot from an external hard drive that can be moved between computers without turning it off.  
+- Network boot: You boot the operating system directly from a local area network (LAN) without using a storage device. Your computer must be connected to a LAN for this option.  
+  - Remote Access Controller (IPMI or similar) has to be enabled on the BIOS and the computer needs to have a Remote access control device, such as IDRAC.  
+- Internet-based boot: You boot the computer from an internet source, as long as it is a secure source. Your computer must be connected to the internet for this option.  
+  - Wake on LAN (WoL). This option requires WoL option to be enabled on the BIOS.  
+
+### Virtual Machines (VMs)  
+A copy of a real machine.  
+They use physical resources like memory, CPU, and storage, but they offer the added benefit of running multiple operating systems at once.  
+  > Let's say I have a Windows machine, and I want to learn another operating system like Linux. I don't want to buy another computer, or have two separate operating systems on my disk. Instead, I can use an application like Virtual Box to install Linux, and have it completely isolated from my machine.  
+- You can utilizes the program you need to use belonging on a different OS then delete it all and clear for space.  
+
+### Chrome OS  
+Main purpose is to be secure and simple for the user to interact with the web. 
+Allows users to browse the web without worrying about malware and to share machines while keeping their data private.  
+- ChromeOS machine is signed in with your Chrome browser which also grabs your personal configurations stored in external servers.  
+  - You only need to deal with the browser, all other processes (Process management, memory, and IO) are happening behind the scenes. 
+- ChromeOS can run Android and Linux applications inside containers.  
+- Users do NOT have administration rights
+  - You will not be able to alter the system configurations.  
+- ChromeOS has automatic update mechanisms that includes a fail0safe in case anything goes wrong.  
+  - The user doesn't have to worry about hacks or possible failures.  

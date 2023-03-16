@@ -14,8 +14,29 @@
   - Computers on a network have an identifier  
 - **MAC address**  
   - Generally permanent and hard-coded onto a device.  
-    > EX:An IP address is your house address, while the MAC address is the name of this recipient of the letter.  
+    > EX: An IP address is your house address, while the MAC address is the name of this recipient of the letter.  
 - **Packet**  
   - When we move data through the network, we break them down into packets. 
-    - Basically, the computer will send a packet to get permission to access Google. The packet knows the IP address but unsure how to get there and goes through countless networks to deliver the packet to Google and Google will send a packet back giving permission.  
- 
+    - Basically, the computer will send a packet to get permission to access Google. The packet knows the IP address but unsure how to get there and goes through countless networks to deliver the packet to Google and Google will send a packet back giving permission.   
+
+## Networking Hardware  
+- **Fiber Optics**  
+Cables contain glass fibers that move data through light instead of electricity.  
+  - Most expensive method but also allows greater speed than all other methods.  
+- **Router**  
+  - Connects lots of different devices together and helps route network traffic.  
+  - Utilizes network protocols to help determine where to send the packets.  
+    - **Network Protocol**  
+      - A network protocol is an established set of rules that determine how data is transmitted between different devices in the same network.  
+  - Sending a packet to a different location that is not connected to our router; they go through many different routers, switches and hubs. 
+      - **Switches**  
+        - Can isolate data transmissions to a specific device. 
+          - >EX: Think of switches like mail rooms in a building, routers get our letters to the building, but once we're inside we use the mail room to figure out where to send a letter.  
+      - **Hubs**  
+        - This is a very simple device that connects together multiple local area network (LAN) devices. The only function of the hub is repeating the electrical signals received on one port, relaying those signals to all other connected ports.  
+  - **Network Stack**  
+A set of hardware or software that provides the infrastructure for a computer. All the components that makes up computer networking.  
+
+## TCP/IP  
+- **Internet Protocol** (IP)  
+  - Responsible  dsfra

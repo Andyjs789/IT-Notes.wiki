@@ -36,7 +36,22 @@ Cables contain glass fibers that move data through light instead of electricity.
         - This is a very simple device that connects together multiple local area network (LAN) devices. The only function of the hub is repeating the electrical signals received on one port, relaying those signals to all other connected ports.  
   - **Network Stack**  
 A set of hardware or software that provides the infrastructure for a computer. All the components that makes up computer networking.  
+>Note: Hub = PCS only and Switches = various devices  
 
 ## TCP/IP  
 - **Internet Protocol** (IP)  
-  - Responsible  dsfra
+  - Responsible for delivering our packets and routing them to the right computers.  
+    - IP being the location and device whereabout holders.  
+- **Transmission Control Protocol** (TCP)  
+  - Handles reliable delivery of information from one network to another.  
+    - Establishes and maintains network conversations by which applications can exchange data.  
+
+## Internet  
+- **Uniform Resource Locator** (URL)  
+The home address for the website.  
+- **Domain name**  
+  - Reddit, Facebook, any name made from anyone for a website.  
+- **Domain Name System (DNS)**  
+  - Acts like an Internet Directory. 
+    - >Ex: The computer doesn't know what Google.com is, but it knows how to get an IP address with DNS.  
+  - Every time you go on a website, the computer is performing a DNS look up to find the IP address of the website name that was typed in. 

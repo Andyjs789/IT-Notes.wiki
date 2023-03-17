@@ -34,6 +34,7 @@ Cables contain glass fibers that move data through light instead of electricity.
           - >EX: Think of switches like mail rooms in a building, routers get our letters to the building, but once we're inside we use the mail room to figure out where to send a letter.  
       - **Hubs**  
         - This is a very simple device that connects together multiple local area network (LAN) devices. The only function of the hub is repeating the electrical signals received on one port, relaying those signals to all other connected ports.  
+        - Devices that serve as a central location through which data travels though.
   - **Network Stack**  
 A set of hardware or software that provides the infrastructure for a computer. All the components that makes up computer networking.  
 >Note: Hub = PCS only and Switches = various devices  
@@ -55,6 +56,8 @@ The home address for the website.
   - Acts like an Internet Directory. 
     - >Ex: The computer doesn't know what Google.com is, but it knows how to get an IP address with DNS.  
   - Every time you go on a website, the computer is performing a DNS look up to find the IP address of the website name that was typed in.  
+  - **Internet Corporation for Assigned Names and Numbers (ICANN)**  
+    - Where websites names are registered. 
 
 ##Limitation of the internet  
 - **IPV4**  

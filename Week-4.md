@@ -14,6 +14,7 @@
   - Computers on a network have an identifier  
 - **MAC address**  
   - Generally permanent and hard-coded onto a device.  
+  - Unique to the individual, it's a 48-bit number normally represented by six groupings of two hexadecimal numbers. 
     > EX: An IP address is your house address, while the MAC address is the name of this recipient of the letter.  
 - **Packet**  
   - When we move data through the network, we break them down into packets. 

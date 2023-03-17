@@ -67,3 +67,7 @@ Consists of 128 bits.
 - **Network Address Translation (NAT)**  
   - Lets organizations use one public IP address and many private IP addresses within the network.  
     - EX: Think of that like a receptionist that a company. You what number to dial to get to the company. Once you reach the receptionist, he can transfer your call to one of the private numbers inside the company.  
+
+## Privacy and Security  
+- **Children's Online Privacy Protection Act (COPPA)**  
+Regulates the information we show to children under the age of 13.  

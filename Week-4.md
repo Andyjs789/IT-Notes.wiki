@@ -54,4 +54,16 @@ The home address for the website.
 - **Domain Name System (DNS)**  
   - Acts like an Internet Directory. 
     - >Ex: The computer doesn't know what Google.com is, but it knows how to get an IP address with DNS.  
-  - Every time you go on a website, the computer is performing a DNS look up to find the IP address of the website name that was typed in. 
+  - Every time you go on a website, the computer is performing a DNS look up to find the IP address of the website name that was typed in.  
+
+##Limitation of the internet  
+- **IPV4**  
+Consists of 32 bits separated into four groups.  
+  - >EX: 192.166.201.254  
+    - There are more websites in the world than there are IPV4 addresses; so they created IPV6.   
+- **IPV6**  
+Consists of 128 bits. 
+  - >EX: 379f:3e7d:4860:0000:0000:66ee:1336:2213  
+- **Network Address Translation (NAT)**  
+  - Lets organizations use one public IP address and many private IP addresses within the network.  
+    - EX: Think of that like a receptionist that a company. You what number to dial to get to the company. Once you reach the receptionist, he can transfer your call to one of the private numbers inside the company.  

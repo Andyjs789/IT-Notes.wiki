@@ -122,7 +122,7 @@
 
 # Motherboard   
   - Allows us to expand our computer's functionality by adding expansion cards, routes power from the power supply and it allows all parts of the computer to communicate with each other.  
-  **Chipset**  
+  - **Chipset**  
     - Decides how components communicate to each other. 
     - Allows us to manage data between our CPU, RAM, and peripherals. 
     - Made up of two chips

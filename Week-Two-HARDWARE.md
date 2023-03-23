@@ -120,8 +120,8 @@
       - DDR1, DDR2, DDR3, and DDR4 (fastest)
         - DDR is faster, takes up less power and has a larger capacity than SDRAM versions. 
 
-# Mother Board   
-  - Allows us to expand our computer's functionality by adding expansion cards, routes power from the power supply and it allows all parts of the computer to communicate with each other. 
+# Motherboard   
+  - Allows us to expand our computer's functionality by adding expansion cards, routes power from the power supply and it allows all parts of the computer to communicate with each other.  
   **Chipset**  
     - Decides how components communicate to each other. 
     - Allows us to manage data between our CPU, RAM, and peripherals. 

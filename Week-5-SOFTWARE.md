@@ -66,3 +66,7 @@ Uses human readable instructions, then sends them through a compiler.
 They aren't compiled ahead-of-time. A file that has code written in one of these languages is usually called a script. 
   - The script is run by an interpreter, which interprets the code into CPU instructions just in time to run them.  
 
+## Installing, Updating, and Removing Software on Windows  
+ 
+- Git
+A version control system that helps keep track of changes made to files and directories.  

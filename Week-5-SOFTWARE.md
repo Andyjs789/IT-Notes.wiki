@@ -59,7 +59,7 @@ Software that's permanently stored on a computer component.
 - **Assembly Language**  
 Allowed computer scientists to use human readable instructions, assembled into code, that the machines could understand.  
   - >EX: Take integer from register 1, take integer from register 2, add integer from register 1 and register 2 and output to register 4.  
-- ** Complied programming languages**  
+- **Complied programming languages**  
 Uses human readable instructions, then sends them through a compiler.  
   - The compiler takes the human language and converts them into machine instructions.  
 - **Interpreted languages**  

@@ -60,7 +60,7 @@ The home address for the website.
   - **Internet Corporation for Assigned Names and Numbers (ICANN)**  
     - Where websites names are registered. 
 
-##Limitation of the internet  
+## Limitation of the internet  
 - **IPV4**  
 Consists of 32 bits separated into four groups.  
   - >EX: 192.166.201.254  

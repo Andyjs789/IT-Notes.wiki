@@ -55,7 +55,7 @@ Tells us everything we need to know about the file
 ## Process Management  
 A process is a program that's executing.  
 A program is an application that we can run.  
-  - **Kernel  
+  - **Kernel**  
     - Manages our resources efficiently so that all the programs we want can be run  
     - Creates process, efficiently schedules them, and manages how processes are terminated. 
     - Has to schedule time for the CPU to execute the instructions in the process  
